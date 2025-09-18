@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Scripts iGaming completo, seja dono do seu próprio negócio!">
+  <title>Scripts iGaming - CYBER-NET</title>
+  <style>
+    /* Estilos globais */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #000;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #00ff00;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Cabeçalho */
+    header {
+      padding: 20px;
+      background: #111;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 2px solid #00ff00;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #00ff00;
+      text-shadow: 0 0 10px #00ff00;
+    }
+
+    header p {
+      font-size: 1rem;
+      margin-top: 10px;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: linear-gradient(145deg, #111, #222);
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #00ff00;
+      text-shadow: 0 0 10px #00ff00;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .hero a {
+      display: inline-block;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      background: #00ff00;
+      color: #000;
+      border-radius: 5px;
+      box-shadow: 0 0 10px #00ff00;
+      font-weight: bold;
+      text-transform: uppercase;
+      transition: 0.3s;
+    }
+
+    .hero a:hover {
+      background: #008000;
+      box-shadow: 0 0 15px #00ff00;
+    }
+
+    /* Produtos */
+    .produtos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px 20px;
+      background: #111;
+    }
+
+    .produto {
+      background: #222;
+      color: #fff;
+      width: 300px;
+      border: 2px solid #00ff00;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: 0.3s;
+      box-shadow: 0 0 10px #00ff00;
+    }
+
+    .produto:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #00ff00;
+    }
+
+    .produto img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: none; /* Oculta a imagem por padrão */
+    }
+
+    .produto h3 {
+      font-size: 1.5rem;
+      padding: 10px;
+      text-align: center;
+      border-bottom: 2px solid #00ff00;
+    }
+
+    .produto p {
+      padding: 10px;
+      font-size: 1rem;
+      text-align: justify;
+    }
+
+    .produto .preco {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #00ff00;
+      text-align: center;
+      padding: 10px;
+    }
+
+    .produto a {
+      display: block;
+      text-align: center;
+      padding: 10px;
+      background: #00ff00;
+      color: #000;
+      font-weight: bold;
+      text-transform: uppercase;
+      border-bottom-left-radius: 10px;
+      border-bottom-right-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .produto a:hover {
+      background: #008000;
+    }
+
+    /* Rodapé */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      border-top: 2px solid #00ff00;
+    }
+
+    footer p {
+      font-size: 1rem;
+    }
+
+    footer a {
+      font-weight: bold;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .produtos {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .produto {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <h1>Scripts iGaming</h1>
+    <p>Seja dono do seu próprio negócio!</p>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Leve todos os scripts por apenas R$ 399,00!</h2>
+    <p>Receba arquivos prontos para execução com material bônus exclusivo. Transforme sua ideia em realidade agora mesmo!</p>
+    <a href="https://wa.me/5521985786921" target="_blank">Comprar Agora</a>
+  </section>
+
+  <!-- Produtos -->
+  <section id="produtos" class="produtos">
+    <div class="produto">
+      <h3>FRUIT CASH</h3>
+      <p>Arquivo ZIP para distribuição.</p>
+    </div>
+    <div class="produto">
+      <h3>DINO CASH</h3>
+      <p>Arquivo ZIP para distribuição.</p>
+    </div>
+    <div class="produto">
+      <h3>Subway CASH</h3>
+      <p>Arquivo ZIP para distribuição.</p>
+    </div>
+    <div class="produto">
+      <h3>FLAPPY</h3>
+      <p>Arquivo ZIP para distribuição.</p>
+    </div>
+    <div class="produto">
+      <h3>Material bônus</h3>
+      <p>Inclui:</p>
+      <ul>
+        <li>MONKEYsDANCEVS (Arquivo ZIP para distribuição)</li>
+        <li>HAMSTERkombatBOT (Arquivo ZIP para distribuição)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>Entre em contato: <a href="https://wa.me/5521985786921" target="_blank">Compre agora +55 21 98578-6921</a></p>
+    <p>CYBER-NET &copy; 2025. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
